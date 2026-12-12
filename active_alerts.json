@@ -1,15 +1,11 @@
 {
-    "lmm:alert:280051:26": {
-        "header": "Uptown [F] trains are running with delays after we performed track maintenance at Broadway-Lafayette St.",
-        "services": "F"
+    "lmm:alert:280171:26": {
+        "header": "Uptown [4][5] trains are running with delays after we requested NYPD assistance for someone being disruptive on a train at Grand Central-42 St.",
+        "services": "5, 4"
     },
-    "lmm:alert:280052:26": {
-        "header": "Uptown [4][6] trains are delayed while we request EMS for a person in need and remove a train from service at Grand Central-42 St.",
-        "services": "6, 4"
-    },
-    "lmm:alert:280050:29": {
-        "header": "Downtown [4][6] trains are running on the express track from Grand Central-42 St to 14 St-Union Sq while we investigate why a train's brakes activated near 42 St.",
-        "services": "6, 4"
+    "lmm:planned_work:37099": {
+        "header": "Downtown [1] trains are stopping at 116 St-Columbia University, Cathedral Pkwy-110 St, and 103 St, but real-time arrival information may be unavailable",
+        "services": "1"
     },
     "lmm:planned_work:37054": {
         "header": "All [SIR] trains from Prince's Bay to Arthur Kill board from the St George-bound platform",
@@ -35,6 +31,10 @@
         "header": "In Brooklyn, Jamaica Center-bound [J] and Middle Village-bound [M] skip Hewes St, Lorimer St and Flushing Av",
         "services": "M, J"
     },
+    "lmm:planned_work:36967": {
+        "header": "In Brooklyn, Manhattan-bound [D] runs via the [N] from Coney Island-Stillwell Av to 36 St, then express to Atlantic Av-Barclays Ctr",
+        "services": "D"
+    },
     "lmm:planned_work:36966": {
         "header": "In Brooklyn, Coney Island-bound [N] stops at 45 St and 53 St",
         "services": "N"
@@ -42,6 +42,14 @@
     "lmm:planned_work:36965": {
         "header": "In Brooklyn, all Coney Island-bound [D] at 36 St board from the local track",
         "services": "D"
+    },
+    "lmm:planned_work:36964": {
+        "header": "In Brooklyn, Manhattan-bound [N] local skips 53 St, 45 St, 25 St, Prospect Av, 4 Av-9 St and Union St",
+        "services": "N"
+    },
+    "lmm:planned_work:36962": {
+        "header": "In Brooklyn, no [R] between 36 St and Bay Ridge-95 St\nLate night [R] service is suspended",
+        "services": "R"
     },
     "lmm:planned_work:36961": {
         "header": "In Lower Manhattan and Brooklyn, [Q] runs via the [R] in both directions between Canal St and DeKalb Av",
@@ -97,7 +105,7 @@
     },
     "lmm:planned_work:36937": {
         "header": "In Queens, Manhattan-bound [E][F] skips Sutphin Blvd and Briarwood",
-        "services": "E, F"
+        "services": "F, E"
     },
     "lmm:planned_work:36936": {
         "header": "In Brooklyn, no [G] between Bedford-Nostrand Avs and Church Av",
@@ -122,6 +130,10 @@
     "lmm:planned_work:36931": {
         "header": "No [4] between 149 St-Hostos and 125 St",
         "services": "4"
+    },
+    "lmm:planned_work:36930": {
+        "header": "No [5] between Bowling Green, Manhattan and E 180 St, Bronx",
+        "services": "5"
     },
     "lmm:planned_work:36929": {
         "header": "[S] 42 Street Shuttle service runs overnight",
@@ -149,11 +161,11 @@
     },
     "lmm:planned_work:36923": {
         "header": "In the Bronx, Westchester Sq-bound express [6X] runs local from 3 Av-138 St to Parkchester",
-        "services": "6, 6X"
+        "services": "6X, 6"
     },
     "lmm:planned_work:36922": {
         "header": "In the Bronx, Manhattan-bound express [6X] runs local from Parkchester to 3 Av-138 St",
-        "services": "6, 6X"
+        "services": "6X, 6"
     },
     "lmm:planned_work:36921": {
         "header": "In the Bronx, no [6] between Westchester Sq and Pelham Bay Park",
@@ -161,7 +173,7 @@
     },
     "lmm:planned_work:36920": {
         "header": "In the Bronx, uptown [2][5] skips Jackson Av, Prospect Av, Intervale Av, Simpson St, Freeman St, 174 St and West Farms Sq-E Tremont Av",
-        "services": "2, 5"
+        "services": "5, 2"
     },
     "lmm:planned_work:36919": {
         "header": "In the Bronx and Upper Manhattan, downtown [1] skips 238 St, 231 St and Marble Hill-225 St",
@@ -179,16 +191,8 @@
         "header": "In Queens, all [7] trains at Vernon Blvd-Jackson Av and Hunters Point Av board from the Manhattan-bound platform",
         "services": "7"
     },
-    "lmm:planned_work:36912": {
-        "header": "[SIR] runs on an adjusted schedule",
-        "services": "SI"
-    },
     "lmm:planned_work:36911": {
         "header": "All [SIR] trains from Grant City to Great Kills board from the St George-bound platform",
-        "services": "SI"
-    },
-    "lmm:planned_work:36910": {
-        "header": "All [SIR] trains from Stapleton to Grasmere board from the St George-bound platform",
         "services": "SI"
     },
     "lmm:planned_work:36873": {
@@ -221,7 +225,7 @@
     },
     "lmm:planned_work:36865": {
         "header": "In Manhattan, uptown [4] local and [6] skip 51 St, 68 St, 77 St, 96 St, 103 St, 110 St and 116 St",
-        "services": "6, 4"
+        "services": "4, 6"
     },
     "lmm:planned_work:36863": {
         "header": "In Queens, all [7] trains at Hunters Point Av and Vernon Blvd-Jackson Av board from the Flushing-bound platform",
@@ -273,7 +277,7 @@
     },
     "lmm:planned_work:36840": {
         "header": "In Manhattan, downtown [4] local and [6] run express from Grand Central-42 St to Brooklyn Bridge-City Hall",
-        "services": "6, 4"
+        "services": "4, 6"
     },
     "lmm:planned_work:36839": {
         "header": "In the Bronx, Manhattan-bound [4] skips 176 St, Mt Eden Av, 170 St, 167 St and 161 St-Yankee Stadium",
@@ -314,22 +318,6 @@
     "lmm:planned_work:36737": {
         "header": "In Brooklyn, Manhattan-bound [D] skips 20 Av, 18 Av, 79 St, 71 St, 55 St, 50 St and Fort Hamilton Pkwy",
         "services": "D"
-    },
-    "lmm:planned_work:36736": {
-        "header": "In Manhattan, uptown [A] stops at 23 St and 50 St",
-        "services": "A"
-    },
-    "lmm:planned_work:36735": {
-        "header": "In Manhattan, downtown [A] stops at 50 St, 23 St and Spring St",
-        "services": "A"
-    },
-    "lmm:planned_work:36734": {
-        "header": "In Brooklyn and Lower Manhattan, no Inwood-bound [A] at High St, Fulton St, Chambers St, Canal St and Spring St",
-        "services": "A"
-    },
-    "lmm:planned_work:36733": {
-        "header": "In Brooklyn and Manhattan, [C] service is rerouted via [D] and [F] in both directions between Jay St-MetroTech and 59 St-Columbus Circle",
-        "services": "C"
     },
     "lmm:planned_work:36729": {
         "header": "In Manhattan and Queens, Forest Hills-bound [R] runs via Roosevelt Island [F] from 57 St-7 Av to 36 St",
@@ -393,11 +381,11 @@
     },
     "lmm:planned_work:36701": {
         "header": "In the Bronx, Manhattan-bound express [6X] runs local from Parkchester to 3 Av-138 St",
-        "services": "6, 6X"
+        "services": "6X, 6"
     },
     "lmm:planned_work:36700": {
         "header": "In the Bronx, Pelham Bay Park-bound express [6X] runs local from 3 Av-138 St to Parkchester",
-        "services": "6, 6X"
+        "services": "6X, 6"
     },
     "lmm:planned_work:36699": {
         "header": "In the Bronx, Pelham Bay Park-bound [6] skips Castle Hill Av, Zerega Av, Westchester Sq-E Tremont Av, Middletown Rd and Buhre Av",
@@ -409,7 +397,7 @@
     },
     "lmm:planned_work:36697": {
         "header": "In the Bronx, Manhattan-bound [2][5] skips West Farms Sq-E Tremont Av, 174 St, Freeman St, Simpson St, Intervale Av, Prospect Av and Jackson Av",
-        "services": "2, 5"
+        "services": "5, 2"
     },
     "lmm:planned_work:36695": {
         "header": "In the Bronx, all [2] trains at E 180 St board from the uptown platform",
@@ -525,11 +513,11 @@
     },
     "lmm:planned_work:36515": {
         "header": "In Manhattan, uptown [2] and [3] run local from Times Sq-42 St to 96 St",
-        "services": "2, 3"
+        "services": "3, 2"
     },
     "lmm:planned_work:36514": {
         "header": "In Manhattan, downtown [2] and [3] stop at 86 St and 79 St",
-        "services": "2, 3"
+        "services": "3, 2"
     },
     "lmm:planned_work:36513": {
         "header": "In the Bronx, [4] runs every 16 minutes between 167 St and Woodlawn",
@@ -601,11 +589,11 @@
     },
     "lmm:planned_work:36412": {
         "header": "In the Bronx, Pelham Bay Park-bound express [6X] runs local from 3 Av-138 St to Parkchester",
-        "services": "6, 6X"
+        "services": "6X, 6"
     },
     "lmm:planned_work:36411": {
         "header": "In the Bronx, Manhattan-bound express [6X] runs local from Parkchester to 3 Av-138 St",
-        "services": "6, 6X"
+        "services": "6X, 6"
     },
     "lmm:planned_work:36410": {
         "header": "In the Bronx, Manhattan-bound [6] skips Buhre Av, Middletown Rd, Westchester Sq-E Tremont Av, Zerega Av and Castle Hill Av",
@@ -614,10 +602,6 @@
     "lmm:planned_work:36408": {
         "header": "In Manhattan, downtown [1] and [2] local skip 86 St, 79 St, 66 St-Lincoln Center, 59 St-Columbus Circle and 50 St",
         "services": "1, 2"
-    },
-    "lmm:planned_work:36406": {
-        "header": "In the Bronx, Woodlawn-bound [4] skips 161 St, 167 St, 170 St, Mt Eden Av and 176 St",
-        "services": "4"
     },
     "lmm:planned_work:36402": {
         "header": "In the Bronx, Manhattan-bound [2] skips Jackson Av",
@@ -647,53 +631,9 @@
         "header": "In Upper Manhattan, no [A] between 168 St and 207 St",
         "services": "A"
     },
-    "lmm:planned_work:36392": {
-        "header": "In Brooklyn, no [G] between Hoyt-Schermerhorn Sts and Church Av\nTrains run every 20 minutes between Bedford-Nostrand Avs and Hoyt-Schermerhorn Sts",
-        "services": "G"
-    },
-    "lmm:planned_work:36391": {
-        "header": "In Brooklyn, Coney Island-bound [F] skips Bergen St, Carroll St, Smith-9 Sts, 4 Av-9 St, 15 St-Prospect Park and Fort Hamilton Pkwy",
-        "services": "F"
-    },
-    "lmm:planned_work:36389": {
-        "header": "In Queens, Manhattan-bound [F] skips Sutphin Blvd, Briarwood and 75 Av",
-        "services": "F"
-    },
-    "lmm:planned_work:36388": {
-        "header": "In Queens, Manhattan-bound [E] skips Briarwood and 75 Av",
-        "services": "E"
-    },
     "lmm:planned_work:36386": {
         "header": "In Upper Manhattan, [A] runs every 30 minutes between Inwood-207 St and 168 St",
         "services": "A"
-    },
-    "lmm:planned_work:36385": {
-        "header": "In Queens, Jamaica Center-bound [E] stops at 75 Av and Briarwood",
-        "services": "E"
-    },
-    "lmm:planned_work:36378": {
-        "header": "No late night [R] between Whitehall St-South Ferry and 59 St, Brooklyn",
-        "services": "R"
-    },
-    "lmm:planned_work:36377": {
-        "header": "In Brooklyn, Manhattan-bound [N] local skips 25 St, Prospect Av, 4 Av-9 St and Union St",
-        "services": "N"
-    },
-    "lmm:planned_work:36376": {
-        "header": "In Brooklyn, Manhattan-bound [D] local skips 25 St, Prospect Av, 4 Av-9 St and Union St",
-        "services": "D"
-    },
-    "lmm:planned_work:36375": {
-        "header": "[J] trains run every 10 minutes",
-        "services": "J"
-    },
-    "lmm:planned_work:36374": {
-        "header": "In Brooklyn, Manhattan-bound [J] skips Chauncey St, Halsey St, Gates Av and Kosciuszko St",
-        "services": "J"
-    },
-    "lmm:planned_work:36373": {
-        "header": "In Brooklyn, [L] runs every 16 minutes between Canarsie-Rockaway Pkwy and Broadway Junction",
-        "services": "L"
     },
     "lmm:planned_work:36370": {
         "header": "In Brooklyn, Manhattan-bound [R] skips 25 St, Prospect Av, 4 Av-9 St and Union St",
@@ -709,7 +649,7 @@
     },
     "lmm:planned_work:36270": {
         "header": "[2][3] runs every 12 minutes",
-        "services": "2, 3"
+        "services": "3, 2"
     },
     "lmm:planned_work:36269": {
         "header": "[1] runs every 8 minutes",
@@ -735,10 +675,6 @@
         "header": "In Brooklyn, Coney Island-bound [D] skips Fort Hamilton Pkwy, 50 St and 55 St",
         "services": "D"
     },
-    "lmm:planned_work:35318": {
-        "header": "In Upper Manhattan, downtown [1] skips 125 St, 116 St-Columbia University, Cathedral Pkwy (110 St) and 103 St",
-        "services": "1"
-    },
     "lmm:planned_work:35124": {
         "header": "Downtown [1] skips 125 St",
         "services": "1"
@@ -753,7 +689,7 @@
     },
     "lmm:planned_work:33366": {
         "header": "Enter 5 Av/53 St [E][F] Station at 5 Av only - Madison Av side of station is exit only",
-        "services": "E, F"
+        "services": "F, E"
     },
     "lmm:planned_work:31871": {
         "header": "In Queens, all Manhattan-bound [7][7X] local/express trains stop at 74 St-Broadway",
@@ -787,16 +723,48 @@
         "header": "In Manhattan, all [L] trains at 3 Av and 1 Av board from the 8 Av-bound platform",
         "services": "L"
     },
-    "lmm:alert:280023:31": {
-        "header": "Northbound B62 buses are detoured due to an illegally parked vehicle on Manhattan Ave between Green St and McGuinness Blvd.",
+    "lmm:alert:280142:31": {
+        "header": "Eastbound M50 buses are detoured due to a road closure at  W 50th St/7th Ave.",
+        "services": "M50"
+    },
+    "lmm:alert:280161:27": {
+        "header": "The 9:00 PM BxM10 trip from Eastchester Rd/Tillotson Ave will not run.\nWe're running as much service as we can with the bus operators we have available.",
+        "services": "BXM10"
+    },
+    "lmm:alert:280141:27": {
+        "header": "The BxM6 trip scheduled to depart from Madison Ave/E 23rd St at 10:15 PM will not run.",
+        "services": "BXM6"
+    },
+    "lmm:alert:280144:27": {
+        "header": "The following BxM8 trips will not run:\nFrom Westchester Ave/Burr Ave: 12:00 AM\nFrom Madison Ave/E 24th St: 01:10 AM",
+        "services": "BXM8"
+    },
+    "lmm:alert:280172:31": {
+        "header": "Northbound B62 buses are detoured due to an illegally parked vehicle at Manhattan Ave/Green St.",
         "services": "B62"
     },
-    "lmm:alert:280049:26": {
-        "header": "You may wait longer for this bus:\nQ10",
-        "services": "Q10"
+    "lmm:planned_work:37101": {
+        "header": "Expect delays on Q9 and Q112 buses.",
+        "services": "Q112, Q09"
+    },
+    "lmm:planned_work:37100": {
+        "header": "Expect delays on Q24, Q25, Q65, Q110, Q111, Q112, Q113, Q114 and Q115 buses.",
+        "services": "Q112, Q25, Q113, Q24, Q111, Q65, Q110, Q114, Q115"
+    },
+    "lmm:planned_work:37093": {
+        "header": "Manhattan-bound Q32 buses will operate via Lexington Ave from E 60th St to W 42nd St",
+        "services": "Q32"
+    },
+    "lmm:planned_work:37092": {
+        "header": "Northbound Q20 and Q44-SBS buses will bypass stops at Main St/Kissena Blvd",
+        "services": "Q44+, Q20"
+    },
+    "lmm:planned_work:37056": {
+        "header": "Southbound M101 local and limited, M102 and M103 stops on Lexington Ave from E 106th St to E 98th St will be closed",
+        "services": "M101, M102, M103"
     },
     "lmm:planned_work:37055": {
-        "header": "Northbound Bx7 buses are bypassing the Broadway/W 187th St stop.\nBoard buses at Broadway/W 188th St instead.",
+        "header": "Northbound Bx7 buses are bypassing the Broadway/W 187th St stop.\nBoard buses at Broadway/Fairview Ave instead.",
         "services": "BX7"
     },
     "lmm:planned_work:37044": {
@@ -821,7 +789,7 @@
     },
     "lmm:planned_work:37039": {
         "header": "Southbound Staten Island express buses will have early, extra service for the holiday eve",
-        "services": "SIM4C, SIM33C, SIM1C, SIM3C, SIM2"
+        "services": "SIM3C, SIM1C, SIM2, SIM33C, SIM4C"
     },
     "lmm:planned_work:37038": {
         "header": "Southbound SIM8 buses will have early, extra service for the holiday eve",
@@ -833,7 +801,7 @@
     },
     "lmm:planned_work:37032": {
         "header": "The northbound M101, M102, M103 stop at 3rd Ave/E 37th St is closed;\nUse the temporary stop at 3rd Ave/E 36th St instead",
-        "services": "M102, M103, M101"
+        "services": "M101, M102, M103"
     },
     "lmm:planned_work:37027": {
         "header": "BxM11 buses will detour via E 57th St and E 42nd St;\nNorthbound to 3rd Ave, Southbound to Lexington Ave",
@@ -841,23 +809,15 @@
     },
     "lmm:planned_work:37026": {
         "header": "BxM8 and BxM10 buses will detour via E 57th St and E 42nd St;\nNorthbound to 3rd Ave, Southbound to Lexington Ave",
-        "services": "BXM8, BXM10"
+        "services": "BXM10, BXM8"
     },
     "lmm:planned_work:37025": {
         "header": "BxM6, BxM7, and BxM9 buses will detour via E 57th St and E 42nd St;\nNorthbound to 3rd Ave, Southbound to Lexington Ave",
-        "services": "BXM9, BXM6, BXM7"
-    },
-    "lmm:planned_work:37024": {
-        "header": "S44 and S94 buses will be detoured between Henderson Ave at Lafayette St and Ferry Terminal Viaduct at Bay St",
-        "services": "S94, S44"
+        "services": "BXM9, BXM7, BXM6"
     },
     "lmm:planned_work:37023": {
         "header": "BxM3 and BxM4 buses will detour via E 57th St and E 42nd St;\nNorthbound to 3rd Ave, Southbound to Lexington Ave",
         "services": "BXM3, BXM4"
-    },
-    "lmm:planned_work:37021": {
-        "header": "S40 and S90 buses will be detoured between Richmond Terrace at Clove Rd and Ferry Terminal Viaduct at Bay St",
-        "services": "S40, S90"
     },
     "lmm:planned_work:37020": {
         "header": "Westbound M66 buses will detour to E 72nd St via 3rd Ave and Lexington Ave;\nNo stops will be missed",
@@ -889,11 +849,11 @@
     },
     "lmm:planned_work:37003": {
         "header": "Southbound BxM3, BxM4, BxM6, BxM7, BxM8, BxM9, BxM10 and BxM11 stops on 5th Ave from E 72nd St to W 43rd St will be closed",
-        "services": "BXM8, BXM11, BXM4, BXM3, BXM9, BXM10, BXM6, BXM7"
+        "services": "BXM11, BXM10, BXM3, BXM8, BXM9, BXM4, BXM7, BXM6"
     },
     "lmm:planned_work:37000": {
         "header": "B32, B43 and B62 buses may experience delays in the Williamsburg area",
-        "services": "B43, B62, B32"
+        "services": "B32, B43, B62"
     },
     "lmm:planned_work:36999": {
         "header": "B61 and B63 buses may experience delays on 9th St between 4th Ave and 6th Ave due to a religious procession",
@@ -907,10 +867,6 @@
         "header": "B4 and B37 buses may experience delays on 3rd Ave from 82nd St to 72nd St",
         "services": "B4, B37"
     },
-    "lmm:planned_work:36996": {
-        "header": "B26, B52 and B54 buses may experience delays in both directions",
-        "services": "B52, B54, B26"
-    },
     "lmm:planned_work:36995": {
         "header": "B1 buses may experience delays on 86th St from Bay 8th St to 16th Ave",
         "services": "B1"
@@ -921,15 +877,11 @@
     },
     "lmm:planned_work:36993": {
         "header": "B13 and B38 buses may experience delays on Dekalb Ave between St Nicholas Ave and Wyckoff Ave",
-        "services": "B38, B13"
-    },
-    "lmm:planned_work:36992": {
-        "header": "Downtown Brooklyn-bound B38 buses may experience delays on Onderdonk Ave from Catalpa Ave to Cornelia St due to a religious procession",
-        "services": "B38"
+        "services": "B13, B38"
     },
     "lmm:planned_work:36991": {
         "header": "B4 and B64 buses may experience delays in the Borough Park area",
-        "services": "B4, B64"
+        "services": "B64, B4"
     },
     "lmm:planned_work:36990": {
         "header": "B60 buses may experience delays on Wilson Ave between Suydam St and Melrose St",
@@ -937,31 +889,15 @@
     },
     "lmm:planned_work:36989": {
         "header": "Buses may experience delays in the Flatbush area along Bedford Ave, Nostrand Ave, Church Ave and Parkside Ave",
-        "services": "B12, B49, B35, B44+, B44"
-    },
-    "lmm:planned_work:36988": {
-        "header": "Northbound B57 buses and Q59 buses in both directions may experience delays on Grand Ave between 61st St and Maspeth Ave",
-        "services": "B57, Q59"
-    },
-    "lmm:planned_work:36987": {
-        "header": "Northbound Q14 buses may experience delays on 103rd Street from Roosevelt Ave to 37th Ave due to a religious procession",
-        "services": "Q14"
-    },
-    "lmm:planned_work:36986": {
-        "header": "Downtown Brooklyn-bound B38 buses may experience delays on Grandview Ave from Metropolitan Ave to Stanhope St due to a religious procession",
-        "services": "B38"
-    },
-    "lmm:planned_work:36985": {
-        "header": "B54 and B69 buses may experience delays on Myrtle Ave between Clermont Ave and Classon Ave due to a religious procession",
-        "services": "B54, B69"
+        "services": "B44+, B35, B12, B44, B49"
     },
     "lmm:planned_work:36982": {
         "header": "Buses operate on a Sunday schedule for New Year's Day",
-        "services": "Q113, QM15, S42, B46, B38, BXM8, M9, Q59, Q70+, Q72, QM31, Q66, B20, QM16, BX41, QM34, Q08, Q54, M15+, BX33, M42, Q1, BX4A, B3, BX8, QM64, S56, Q53+, Q18, B99, BX46, QM10, Q36, Q89, Q58, Q30, S53, Q45, M103, B48, BX23, QM21, SIM33C, QM1, BX40, B8, B26, Q52+, BX13, Q86, Q67, SIM33, BM1, SIM30, Q98, BX92, Q114, BX10, Q35, QM24, B100, Q88, BX25, X38, B83, Q90, QM65, M102, M10, BX29, B46+, BM3, S55, Q60, Q29, SIM11, M116, S66, B43, B6, Q109, M31, SIM32, Q48, X28, M3, Q28, BX5, Q25, M50, B52, BX7, M5, BX95, Q61, B2, SIM15, QM35, SIM4C, S81, Q14, B106, Q104, B84, M55, M4, M106, S48, SIM1, S90, S98, M11, B16, BX2, M34+, X37, Q69, Q13, Q40, M60+, Q32, BX27, B57, BX17, M8, Q51, Q82, SIM35, B12, Q5, SIM1C, BXM9, QM36, M100, B82, B94, BX42, M98, SIM7, SIM9, B25, M101, Q22, SIM24, QM12, B4, Q43, B61, BX22, BM5, M12, Q26, M20, Q3, Q83, BM2, BX12+, B47, S44, Q56, B13, B9, M57, B111, Q33, M7, B103, B36, QM44, SIM3C, M15, Q20, M35, BX24, BXM4, M23+, BX36, BX19, Q74, B96, M96, SIM3, QM7, M14A+, M1, BX9, B69, B74, SIM31, B1, Q15, B39, S93, B82+, Q23, S94, S62, SIM22, BX41+, B90, B68, Q2, QM32, B60, Q63, QM11, BX30, B67, Q49, M34A+, M90, S61, B41, BX15, SIM6, B11, S54, BM4, BXM10, Q31, B37, Q108, Q76, M86+, B116, M72, B14, S46, BXM3, S96, M22, B62, SIM4, Q07, Q77, Q46, QM5, M125, B93, BX26, SIM8, Q75, BX38, Q65, QM17, BXM11, QM8, SIM25, Q112, B15, BXM2, Q42, Q38, B63, B24, B45, B65, BXM1, Q85, S57, B35, SIM5, S84, B31, B32, Q100, Q50, Q09, Q41, BX12, Q44+, Q110, BX16, Q111, QM42, SIM10, Q10, BX11, Q55, QM4, Q24, Q11, QM40, SIM26, Q102, S52, M79+, S91, Q37, B49, S86, Q96, Q17, BX6+, M104, Q87, M21, S89, S51, M2, Q80, B64, S59, Q06, X27, Q115, S76, QM68, BX21, QM6, BX31, B54, S40, SIM2, SIM34, QM2, B7, Q103, Q101, B102, Q12, QM63, S79+, Q84, Q39, Q121, Q19, Q64, M66, BX34, QM20, BX32, B44, BX6, BXM6, BXM7, B42, QM18, QM25, BX28, B44+, SIM23, M14D+, B70, BX18A, BX35, Q4, BX39, Q16, S92, BX3, BX4, BX1, BXM18, BX20, Q97, B17, BX18B, Q27, Q47, S78, S74"
+        "services": "M5, S66, B63, SIM7, B74, M34A+, Q20, Q90, B60, B106, BXM3, BX41+, Q82, BM5, Q26, X28, Q4, BX30, Q06, Q14, Q52+, Q53+, S51, S52, BX32, M3, Q121, B52, BX20, B111, Q84, BXM11, Q109, SIM22, M86+, SIM35, Q58, Q114, SIM25, SIM5, Q74, QM11, B8, BM2, B36, BM1, BX11, Q29, BX1, B24, B16, BX18B, B26, Q49, B67, BX15, B35, S78, Q2, B103, B68, SIM4, S54, Q104, SIM10, QM64, B46, BXM7, BX9, BX34, QM63, SIM6, S89, B4, BX7, B61, BXM1, QM15, B45, Q45, M55, Q25, M1, Q69, BX17, BX46, S86, Q102, X38, BX21, M104, Q101, Q55, B54, QM8, Q19, B69, B57, Q96, QM18, QM17, Q113, BX41, Q85, Q112, Q89, B116, M79+, M106, B93, SIM26, B94, Q39, B41, QM10, BX16, BX24, SIM24, Q97, BXM9, B12, B1, BX22, QM21, Q43, B90, S84, Q30, BX26, B13, BX18A, Q87, Q64, M103, M8, SIM4C, Q61, M90, M23+, Q42, M22, BX92, B49, SIM30, QM32, QM44, M11, QM24, BX39, B83, Q15, Q60, SIM11, B31, S96, S42, BX8, BXM8, BM4, Q76, S98, Q80, B64, BX42, SIM31, B100, B82, SIM33, Q3, SIM33C, B102, BX25, QM16, BX19, Q37, S53, SIM23, QM4, Q77, Q98, Q31, Q108, M50, S93, Q09, BX28, Q110, M12, QM65, Q27, Q32, SIM3C, M116, Q10, S76, M72, BX4A, QM31, Q22, M21, SIM3, QM20, S91, M31, B3, BXM6, M4, Q103, Q47, QM7, Q67, M100, Q35, S57, S62, B46+, BX12+, S61, M101, M2, Q66, BX36, Q41, SIM1C, BX40, M125, Q63, QM42, BX10, X27, S46, QM2, Q54, QM35, Q83, Q44+, X37, M10, B32, Q18, Q5, B17, SIM2, M14D+, B9, Q50, S40, BXM2, B65, Q13, M66, S44, Q08, BX12, M7, Q36, Q23, BM3, M15, B43, BX35, M20, BX2, BX95, B37, Q59, B44, SIM32, SIM9, B42, B62, Q86, B38, BX3, B70, Q72, Q88, B39, Q48, B44+, BX4, S55, M60+, B84, Q07, BX31, BX27, QM40, B14, S79+, S90, B11, BX23, Q38, Q40, M14A+, Q1, Q33, BX33, S74, BX6, QM36, S92, Q115, QM25, QM6, QM5, B47, B96, QM34, B82+, BX5, Q70+, BXM4, SIM34, S56, B15, M34+, B48, B2, B7, S94, QM12, Q56, BX13, QM68, Q100, SIM1, S81, Q51, Q46, M15+, Q12, M35, S59, Q111, Q65, M9, S48, BXM10, Q24, Q75, M102, B20, BXM18, B99, Q16, QM1, M98, SIM8, Q11, BX6+, Q28, BX29, B6, SIM15, M42, M96, Q17, BX38, B25, M57"
     },
     "lmm:planned_work:36981": {
         "header": "Buses operate on a Sunday schedule for Christmas Day",
-        "services": "Q113, QM15, S42, B46, B38, BXM8, M9, Q59, Q70+, Q72, QM31, Q66, B20, QM16, BX41, QM34, Q08, Q54, M15+, BX33, M42, Q1, BX4A, B3, BX8, QM64, S56, Q53+, Q18, B99, BX46, QM10, Q36, Q89, Q58, Q30, S53, Q45, M103, B48, BX23, QM21, SIM33C, QM1, BX40, B8, B26, Q52+, BX13, Q86, Q67, SIM33, BM1, SIM30, Q98, BX92, Q114, BX10, Q35, QM24, B100, Q88, BX25, X38, B83, Q90, QM65, M102, M10, BX29, B46+, BM3, S55, Q60, Q29, SIM11, M116, S66, B43, B6, Q109, M31, SIM32, Q48, X28, M3, Q28, BX5, Q25, M50, B52, BX7, M5, BX95, Q61, B2, SIM15, QM35, SIM4C, S81, Q14, B106, Q104, B84, M55, M4, M106, S48, SIM1, S90, S98, M11, B16, BX2, M34+, X37, Q69, Q13, Q40, M60+, Q32, BX27, B57, BX17, M8, Q51, Q82, SIM35, B12, Q5, SIM1C, BXM9, QM36, M100, B82, B94, BX42, M98, SIM7, SIM9, B25, M101, Q22, SIM24, QM12, B4, Q43, B61, BX22, BM5, M12, Q26, M20, Q3, Q83, BM2, BX12+, B47, S44, Q56, B13, B9, M57, B111, Q33, M7, B103, B36, QM44, SIM3C, M15, Q20, M35, BX24, BXM4, M23+, BX36, BX19, Q74, B96, M96, SIM3, QM7, M14A+, M1, BX9, B69, B74, SIM31, B1, Q15, B39, S93, B82+, Q23, S94, S62, SIM22, BX41+, B90, B68, Q2, QM32, B60, Q63, QM11, BX30, B67, Q49, M34A+, M90, S61, B41, BX15, SIM6, B11, S54, BM4, BXM10, Q31, B37, Q108, Q76, M86+, B116, M72, B14, S46, BXM3, S96, M22, B62, SIM4, Q07, Q77, Q46, QM5, M125, B93, BX26, SIM8, Q75, BX38, Q65, QM17, BXM11, QM8, SIM25, Q112, B15, BXM2, Q42, Q38, B63, B24, B45, B65, BXM1, Q85, S57, B35, SIM5, S84, B31, B32, Q100, Q50, Q09, Q41, BX12, Q44+, Q110, BX16, Q111, QM42, SIM10, Q10, BX11, Q55, QM4, Q24, Q11, QM40, SIM26, Q102, S52, M79+, S91, Q37, B49, S86, Q96, Q17, BX6+, M104, Q87, M21, S89, S51, M2, Q80, B64, S59, Q06, X27, Q115, S76, QM68, BX21, QM6, BX31, B54, S40, SIM2, SIM34, QM2, B7, Q103, Q101, B102, Q12, QM63, S79+, Q84, Q39, Q121, Q19, Q64, M66, BX34, QM20, BX32, B44, BX6, BXM6, BXM7, B42, QM18, QM25, BX28, B44+, SIM23, M14D+, B70, BX18A, BX35, Q4, BX39, Q16, S92, BX3, BX4, BX1, BXM18, BX20, Q97, B17, BX18B, Q27, Q47, S78, S74"
+        "services": "M5, S66, B63, SIM7, B74, M34A+, Q20, Q90, B60, B106, BXM3, BX41+, Q82, BM5, Q26, X28, Q4, BX30, Q06, Q14, Q52+, Q53+, S51, S52, BX32, M3, Q121, B52, BX20, B111, Q84, BXM11, Q109, SIM22, M86+, SIM35, Q58, Q114, SIM25, SIM5, Q74, QM11, B8, BM2, B36, BM1, BX11, Q29, BX1, B24, B16, BX18B, B26, Q49, B67, BX15, B35, S78, Q2, B103, B68, SIM4, S54, Q104, SIM10, QM64, B46, BXM7, BX9, BX34, QM63, SIM6, S89, B4, BX7, B61, BXM1, QM15, B45, Q45, M55, Q25, M1, Q69, BX17, BX46, S86, Q102, X38, BX21, M104, Q101, Q55, B54, QM8, Q19, B69, B57, Q96, QM18, QM17, Q113, BX41, Q85, Q112, Q89, B116, M79+, M106, B93, SIM26, B94, Q39, B41, QM10, BX16, BX24, SIM24, Q97, BXM9, B12, B1, BX22, QM21, Q43, B90, S84, Q30, BX26, B13, BX18A, Q87, Q64, M103, M8, SIM4C, Q61, M90, M23+, Q42, M22, BX92, B49, SIM30, QM32, QM44, M11, QM24, BX39, B83, Q15, Q60, SIM11, B31, S96, S42, BX8, BXM8, BM4, Q76, S98, Q80, B64, BX42, SIM31, B100, B82, SIM33, Q3, SIM33C, B102, BX25, QM16, BX19, Q37, S53, SIM23, QM4, Q77, Q98, Q31, Q108, M50, S93, Q09, BX28, Q110, M12, QM65, Q27, Q32, SIM3C, M116, Q10, S76, M72, BX4A, QM31, Q22, M21, SIM3, QM20, S91, M31, B3, BXM6, M4, Q103, Q47, QM7, Q67, M100, Q35, S57, S62, B46+, BX12+, S61, M101, M2, Q66, BX36, Q41, SIM1C, BX40, M125, Q63, QM42, BX10, X27, S46, QM2, Q54, QM35, Q83, Q44+, X37, M10, B32, Q18, Q5, B17, SIM2, M14D+, B9, Q50, S40, BXM2, B65, Q13, M66, S44, Q08, BX12, M7, Q36, Q23, BM3, M15, B43, BX35, M20, BX2, BX95, B37, Q59, B44, SIM32, SIM9, B42, B62, Q86, B38, BX3, B70, Q72, Q88, B39, Q48, B44+, BX4, S55, M60+, B84, Q07, BX31, BX27, QM40, B14, S79+, S90, B11, BX23, Q38, Q40, M14A+, Q1, Q33, BX33, S74, BX6, QM36, S92, Q115, QM25, QM6, QM5, B47, B96, QM34, B82+, BX5, Q70+, BXM4, SIM34, S56, B15, M34+, B48, B2, B7, S94, QM12, Q56, BX13, QM68, Q100, SIM1, S81, Q51, Q46, M15+, Q12, M35, S59, Q111, Q65, M9, S48, BXM10, Q24, Q75, M102, B20, BXM18, B99, Q16, QM1, M98, SIM8, Q11, BX6+, Q28, BX29, B6, SIM15, M42, M96, Q17, BX38, B25, M57"
     },
     "lmm:planned_work:36979": {
         "header": "Eastbound B63 buses are detoured due to construction at Dean St from 4th Ave to 5th Ave",
@@ -981,15 +917,11 @@
     },
     "lmm:planned_work:36974": {
         "header": "Southbound SIM10 and SIM31 buses will not make the 5th Ave/W 51st Stop due to the Rockefeller Center Holiday Events.\nUse 5th Ave/W 54th St instead.",
-        "services": "SIM31, SIM10"
+        "services": "SIM10, SIM31"
     },
     "lmm:planned_work:36973": {
         "header": "Eastbound B14 stop on Eastern Parkway at Rochester Ave has been removed",
         "services": "B14"
-    },
-    "lmm:planned_work:36972": {
-        "header": "Southbound Bx3, Bx9, and Bx32 buses will bypass stops at West Kingsbridge Rd/University Ave",
-        "services": "BX9, BX3, BX32"
     },
     "lmm:planned_work:36970": {
         "header": "No Q24 service between 88th Ave at Parsons Blvd and 153rd St at Jamaica Ave",
@@ -1009,19 +941,11 @@
     },
     "lmm:planned_work:36897": {
         "header": "Southbound Staten Island express buses will have early, extra service for the holiday eve",
-        "services": "SIM4C, SIM33C, SIM1C, SIM3C, SIM2"
+        "services": "SIM3C, SIM1C, SIM2, SIM33C, SIM4C"
     },
     "lmm:planned_work:36892": {
         "header": "Southbound B63 stops on 5th Ave from 60th St to 66th St will be closed",
         "services": "B63"
-    },
-    "lmm:planned_work:36881": {
-        "header": "Southbound BxM7 buses may experience delays as they detour to Boller Ave from Stillwell Ave to Erkine Pl;\nNo stops will be missed",
-        "services": "BXM7"
-    },
-    "lmm:planned_work:36880": {
-        "header": "Southbound Bx23 buses may experience delays as they detour to Boller Ave from Stillwell Ave to Erkine Pl;\nNo stops will be missed",
-        "services": "BX23"
     },
     "lmm:planned_work:36861": {
         "header": "Southbound M5 stops on Central Park South at 6th Ave and 5th Ave from W 58th St to W 44th St will be closed",
@@ -1037,7 +961,7 @@
     },
     "lmm:planned_work:36844": {
         "header": "Southbound SIM1C and SIM3C stops on W 57th St at 6th Ave and on 5th Ave at E 55th St and W 48th St will be closed",
-        "services": "SIM1C, SIM3C"
+        "services": "SIM3C, SIM1C"
     },
     "lmm:planned_work:36843": {
         "header": "SIM4C and SIM33C buses will be detoured between Madison Ave at E 42nd St and 7th Ave at W 42nd St",
@@ -1049,7 +973,7 @@
     },
     "lmm:planned_work:36841": {
         "header": "M1, M2, M3, and M4 buses will be detoured between 5th Ave at E 57th St and Madison Ave at E 42nd St",
-        "services": "M4, M2, M3, M1"
+        "services": "M2, M3, M4, M1"
     },
     "lmm:planned_work:36832": {
         "header": "Southbound Bx9 buses are detoured due to a road closure on Broadway from W 231st St to W 230th St.",
@@ -1071,13 +995,9 @@
         "header": "Q59 buses are detoured from Grand St/Grand Ave between 55th St and the Metropolitan Ave Bridge in both directions",
         "services": "Q59"
     },
-    "lmm:planned_work:36778": {
-        "header": "Q59 buses are detoured from Grand St/Grand Ave between 55th St and the Metropolitan Ave Bridge in both directions",
-        "services": "Q59"
-    },
     "lmm:planned_work:36771": {
         "header": "Southbound SIM1C, SIM3C, SIM4C, and SIM33C buses will be detoured from 7th Ave at W 42nd St to 5th Ave",
-        "services": "SIM4C, SIM1C, SIM3C, SIM33C"
+        "services": "SIM4C, SIM3C, SIM33C, SIM1C"
     },
     "lmm:planned_work:36726": {
         "header": "The LaGuardia-bound Q90 stop on Seaver Way at Roosevelt Ave is closed, please use the stops on Roosevelt Ave at College Point Blvd or Seaver Way at 35th Ave",
@@ -1089,11 +1009,11 @@
     },
     "lmm:planned_work:36651": {
         "header": "Buses may experience delays because it's a Gridlock Alert Day",
-        "services": "SIM4C, QM35, QM32, QM7, QM15, SIM11, BXM3, QM11, BXM9, QM36, BM1, QM17, SIM1C, SIM26, SIM30, SIM23, SIM31, BXM8, BXM11, X27, QM31, QM10, QM8, QM24, QM44, SIM24, SIM3C, X28, QM12, SIM25, X38, QM16, QM20, BXM2, BXM4, QM6, BM5, BM4, SIM6, QM34, BXM10, QM5, QM21, QM42, SIM10, X37, SIM33C, BXM6, BM2, BXM7, QM1, SIM22, QM4, SIM8, QM2, QM18, BM3, BXM18, BXM1, QM40"
+        "services": "BXM11, SIM22, BXM8, BXM4, BM4, BXM6, QM42, SIM25, SIM26, SIM30, QM7, SIM10, BXM2, QM21, X27, BXM10, BXM3, X38, QM12, QM32, BXM7, QM2, BXM18, QM44, BM5, QM10, QM11, SIM31, QM1, BM2, X28, SIM3C, BM3, QM24, SIM6, QM35, QM8, BM1, SIM8, SIM33C, QM36, SIM24, QM16, QM18, BXM1, QM17, QM40, QM6, SIM1C, QM31, QM5, SIM23, X37, QM4, QM15, BXM9, SIM4C, SIM11, QM20, QM34"
     },
     "lmm:planned_work:36650": {
         "header": "Buses may experience delays because it's a Gridlock Alert Day",
-        "services": "SIM4C, QM35, QM32, QM7, QM15, SIM11, BXM3, QM11, BXM9, QM36, BM1, QM17, SIM1C, SIM26, SIM30, SIM23, SIM31, BXM8, BXM11, X27, QM31, QM10, QM8, QM24, QM44, SIM24, SIM3C, X28, QM12, SIM25, X38, QM16, QM20, BXM2, BXM4, QM6, BM5, BM4, SIM6, QM34, BXM10, QM5, QM21, QM42, SIM10, X37, SIM33C, BXM6, BM2, BXM7, QM1, SIM22, QM4, SIM8, QM2, QM18, BM3, BXM18, BXM1, QM40"
+        "services": "BXM11, SIM22, BXM8, BXM4, BM4, BXM6, QM42, SIM25, SIM26, SIM30, QM7, SIM10, BXM2, QM21, X27, BXM10, BXM3, X38, QM12, QM32, BXM7, QM2, BXM18, QM44, BM5, QM10, QM11, SIM31, QM1, BM2, X28, SIM3C, BM3, QM24, SIM6, QM35, QM8, BM1, SIM8, SIM33C, QM36, SIM24, QM16, QM18, BXM1, QM17, QM40, QM6, SIM1C, QM31, QM5, SIM23, X37, QM4, QM15, BXM9, SIM4C, SIM11, QM20, QM34"
     },
     "lmm:planned_work:36646": {
         "header": "Eastbound B65 buses are detoured due to construction at Dean St/4th Ave.",
@@ -1105,11 +1025,11 @@
     },
     "lmm:planned_work:36614": {
         "header": "Southbound SIM1, SIM1C, SIM3C, SIM4, SIM4C, SIM33C stop at Broadway/Rector St is closed;\nBuses will stop at Broadway/Exchange Alley (south side)",
-        "services": "SIM1, SIM4C, SIM4, SIM1C, SIM3C, SIM33C"
+        "services": "SIM3C, SIM1C, SIM1, SIM4, SIM33C, SIM4C"
     },
     "lmm:planned_work:36581": {
         "header": "BxM1, BxM2, BxM18, and Bx10 buses may experience delays on Johnson Ave between Irwin Ave and Kappock St in both directions",
-        "services": "BXM2, BXM1, BXM18, BX10"
+        "services": "BXM1, BX10, BXM18, BXM2"
     },
     "lmm:planned_work:36575": {
         "header": "M50 buses will be detoured between W 50th St at 6th Ave and E 49th St at Madison Ave",
@@ -1125,7 +1045,7 @@
     },
     "lmm:planned_work:36471": {
         "header": "SIM1C, SIM3, SIM3C and SIM10 buses will drop off only at 6th Ave/W 50th St;\nUse the stop on 6th Ave/W 52nd St instead",
-        "services": "SIM1C, SIM3, SIM3C, SIM10"
+        "services": "SIM3C, SIM1C, SIM3, SIM10"
     },
     "lmm:planned_work:36468": {
         "header": "Westbound S78 stop on Hylan Blvd at Adams Ave has been removed",
@@ -1133,7 +1053,7 @@
     },
     "lmm:planned_work:36448": {
         "header": "QM15, QM16, QM17 and QM18 bypass the stop on 6th Ave/W 51st St -use the stop on 6th Ave/W 52nd St instead",
-        "services": "QM15, QM16, QM18, QM17"
+        "services": "QM16, QM17, QM15, QM18"
     },
     "lmm:planned_work:36447": {
         "header": "QM10, QM12, and QM24 bypass the stop on 6th Ave/W 51st St -use the stop after the intersection, far side of W 51st St instead",
@@ -1141,7 +1061,7 @@
     },
     "lmm:planned_work:36446": {
         "header": "QM1, QM5, and QM6 bypass the stop on 6th Ave/W 49th St -use the stop on 6th Ave/W 48th St instead",
-        "services": "QM1, QM5, QM6"
+        "services": "QM5, QM1, QM6"
     },
     "lmm:planned_work:36439": {
         "header": "B67 stops on Flatbush Ave between State St and Grand Army Plaza are being relocated to a new boarding island as part of the Flatbush Ave Bus Lane Project",
@@ -1157,7 +1077,7 @@
     },
     "lmm:planned_work:36407": {
         "header": "Northbound M5 local, M5 limited, and M7 local buses bypass the stop on 6th Ave/W 50th St;\nUse the stops on W 51st St instead",
-        "services": "M7, M5"
+        "services": "M5, M7"
     },
     "lmm:planned_work:36405": {
         "header": "Southbound M4 and M5 local buses bypass the stop on 5th Ave/W49th St -use the stops on W 52nd St instead",
@@ -1165,7 +1085,7 @@
     },
     "lmm:planned_work:36404": {
         "header": "Southbound M1, M2, M4, and M5 limited buses will bypass the stop on 5th Ave/ W 50th St -use the stop on W 51st St instead",
-        "services": "M4, M2, M5, M1"
+        "services": "M2, M4, M5, M1"
     },
     "lmm:planned_work:36403": {
         "header": "Southbound M1, M2 and M3 local buses bypass the stop on 5th Ave/W 50th St -use the stop on W 53rd St instead",
@@ -1177,7 +1097,7 @@
     },
     "lmm:planned_work:36173": {
         "header": "Northbound B37 and B103 buses will bypass the stop at 3rd Ave/8th St",
-        "services": "B37, B103"
+        "services": "B103, B37"
     },
     "lmm:planned_work:35876": {
         "header": "Dyker Heights-bound B70 stop on 39th St/3rd Ave has been removed",
@@ -1193,7 +1113,7 @@
     },
     "lmm:planned_work:35771": {
         "header": "SIM8, SIM22, SIM25, SIM26, and SIM30 buses are experiencing delays on 9th Ave/W 42nd St",
-        "services": "SIM22, SIM8, SIM26, SIM30, SIM25"
+        "services": "SIM22, SIM8, SIM25, SIM26, SIM30"
     },
     "lmm:planned_work:35726": {
         "header": "Northbound Q17 buses will bypass stops at 188th St/87th Dr",
@@ -1217,11 +1137,11 @@
     },
     "lmm:planned_work:34757": {
         "header": "Southbound Bx1, Bx2 stops on Grand Concourse from Minerva Pl to East Kingsbridge Rd have been relocated",
-        "services": "BX1, BX2"
+        "services": "BX2, BX1"
     },
     "lmm:planned_work:34520": {
         "header": "Westbound QM2 and QM20 will be detoured between 138th St and Linden Pl",
-        "services": "QM2, QM20"
+        "services": "QM20, QM2"
     },
     "lmm:planned_work:34517": {
         "header": "Q61 will be detoured in both directions between Linden Pl and 138th St",
@@ -1233,7 +1153,7 @@
     },
     "lmm:planned_work:34119": {
         "header": "Southbound M11 and eastbound M34A-SBS stop at 9th Ave/W 40th St is closed",
-        "services": "M11, M34A+"
+        "services": "M34A+, M11"
     },
     "lmm:planned_work:33696": {
         "header": "Eastbound Q58 buses are bypassing the stop on 108th St at Horace Harding Expressway, please use the temporary stop on 108th St at Waldron St",
@@ -1253,11 +1173,11 @@
     },
     "lmm:planned_work:33309": {
         "header": "QM31, QM32, QM34, QM35, QM36, QM40, QM42 and QM44 buses are bypassing the stop at 3rd Ave/E 50 St.  \nUse temporary stop on 3rd Ave between E 48 St and E 49 St",
-        "services": "QM35, QM32, QM44, QM31, QM34, QM36, QM42, QM40"
+        "services": "QM40, QM31, QM35, QM32, QM44, QM36, QM42, QM34"
     },
     "lmm:planned_work:33213": {
         "header": "Eastbound M14D-SBS and M21 buses are bypassing the stop on East Houston St at Columbia St",
-        "services": "M21, M14D+"
+        "services": "M14D+, M21"
     },
     "lmm:planned_work:33013": {
         "header": "M20 buses will skip Varick St/Charlton St and Varick St/Watts St during PM rush hours at the bus operator's discretion",
@@ -1285,7 +1205,7 @@
     },
     "lmm:planned_work:32050": {
         "header": "Eastbound QM2 and QM20 buses may have longer running times during construction along Madison Ave from E 58th St to E 59th St",
-        "services": "QM2, QM20"
+        "services": "QM20, QM2"
     },
     "lmm:planned_work:31775": {
         "header": "B69 buses are operating between 7th Ave at Sterling Pl and Vanderbilt Pl at Park Pl",
@@ -1329,7 +1249,7 @@
     },
     "lmm:planned_work:31066": {
         "header": "Northbound M101, M102, and M103 stop on 3rd Ave at E 42nd St has been moved",
-        "services": "M102, M103, M101"
+        "services": "M101, M102, M103"
     },
     "lmm:planned_work:31064": {
         "header": "M15 will bypass stops at South St/Whitehall St; The first and last stops will be made on Whitehall St/Water St",
@@ -1381,7 +1301,7 @@
     },
     "lmm:planned_work:23569": {
         "header": "Staten Island-bound SIM5, SIM15 and SIM35 stop on State St at Bridge St is closed; use the temporary stop on State St closer to Bridge St instead",
-        "services": "SIM15, SIM5, SIM35"
+        "services": "SIM5, SIM35, SIM15"
     },
     "lmm:planned_work:23566": {
         "header": "Northbound M20 and M55 stop on State St at Bridge St is closed; use the temporary stop on State St before the intersection instead",
@@ -1393,7 +1313,7 @@
     },
     "lmm:planned_work:21840": {
         "header": "Southbound SIM6 and SIM11 buses are skipping the stop on Lexington Ave at E 45th St - use the temporary stop on Lexington Ave at E 44th St instead",
-        "services": "SIM6, SIM11"
+        "services": "SIM11, SIM6"
     },
     "lmm:planned_work:21838": {
         "header": "Southbound SIM22 and SIM26 are skipping the stop on Lexington Ave at E 45th St - use stop on Lexington Ave at 44th St instead",
@@ -1401,7 +1321,7 @@
     },
     "lmm:planned_work:21837": {
         "header": "Southbound M101, M102 and M103 buses are skipping the stop on Lexington Ave at E 46th St; use the temporary stop on Lexington Ave at E 45th St instead",
-        "services": "M102, M103, M101"
+        "services": "M101, M102, M103"
     },
     "lmm:planned_work:18087": {
         "header": "Eastbound M79-SBS stop on W 81st St at Central Park West is temporarily closed; please use the nearby stop on W 81st St at Columbus Ave",
@@ -1429,30 +1349,26 @@
     },
     "lmm:planned_work:9431": {
         "header": "Staten Island-bound SIM5, SIM15 and SIM35 stop on Water St at Hanover Sq is closed and buses make a temporary stop on Water St at Broad St instead",
-        "services": "SIM15, SIM5, SIM35"
+        "services": "SIM5, SIM35, SIM15"
     },
     "lmm:planned_work:37017": {
         "header": "Extra evening and late-night trains are running",
-        "services": "4, 10, 9, 1, 5"
+        "services": "9, 5, 4, 1, 10"
     },
     "lmm:planned_work:37016": {
         "header": "LIRR trains run on a weekend schedule on New Years Day",
-        "services": "2, 4, 3, 10, 12, 8, 6, 7, 9, 1, 5, 13"
+        "services": "3, 4, 13, 5, 8, 2, 9, 1, 6, 12, 10, 7"
     },
     "lmm:planned_work:36980": {
         "header": "Alcohol is not allowed on LIRR trains or at stations",
-        "services": "2, 4, 3, 10, 12, 8, 6, 7, 9, 1, 5, 13"
+        "services": "3, 4, 13, 5, 8, 2, 9, 1, 6, 12, 10, 7"
     },
     "lmm:planned_work:36838": {
         "header": "LIRR trains run on a weekend schedule on Christmas Day",
-        "services": "2, 4, 3, 10, 12, 8, 6, 7, 9, 1, 5, 13"
+        "services": "3, 4, 13, 5, 8, 2, 9, 1, 6, 12, 10, 7"
     },
     "lmm:planned_work:36837": {
         "header": "Westbound trains skip Elmont-UBS Arena, Queens Village, and Hollis",
-        "services": "2"
-    },
-    "lmm:planned_work:36753": {
-        "header": "Eastbound trains skip Hollis, Queens Village, and Elmont-UBS Arena",
         "services": "2"
     },
     "lmm:planned_work:36607": {
@@ -1462,6 +1378,10 @@
     "lmm:planned_work:34131": {
         "header": "You must be in the first four cars for eastbound trains and the first six cars for westbound trains to exit at Forest Hills",
         "services": "12"
+    },
+    "lmm:alert:280170:24": {
+        "header": "The 7:55pm train from Poughkeepsie to Grand Central is operating 10-15 minutes late after a mechanical issue at Croton-Harmon.",
+        "services": "1, MNR"
     },
     "lmm:planned_work:37022": {
         "header": "The Hudson Line operates on a modified late-night schedule",
@@ -1473,7 +1393,11 @@
     },
     "lmm:planned_work:36914": {
         "header": "The Hudson, Harlem, and New Haven lines run on a special reduced schedule on Christmas Day",
-        "services": "2, 4, 3, 6, 1, 5, wassaic"
+        "services": "3, 4, 5, 2, wassaic, 1, 6"
+    },
+    "lmm:planned_work:36886": {
+        "header": "No Alcohol Permitted, Added Train Service on Metro-North Trains",
+        "services": "3, 4, 5, 2, wassaic, 1, 6"
     },
     "lmm:planned_work:36606": {
         "header": "Extra Shoppers Special trains are running between New Haven and Grand Central",
@@ -1481,7 +1405,7 @@
     },
     "lmm:planned_work:36477": {
         "header": "The Hudson, Harlem, and New Haven Lines run on a Friday schedule",
-        "services": "1, 3, 2"
+        "services": "3, 1, 2"
     },
     "lmm:planned_work:32982": {
         "header": "Buses replace trains between Bridgeport and Waterbury",
